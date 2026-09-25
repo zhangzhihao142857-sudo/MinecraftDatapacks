@@ -1,0 +1,6 @@
+{
+    "values": [
+        "chair:get_chair_trigger",
+        "chair:kill_chair_trigger"
+    ]
+}

@@ -1,0 +1,1 @@
+function rod:on_hook/on_hook_main

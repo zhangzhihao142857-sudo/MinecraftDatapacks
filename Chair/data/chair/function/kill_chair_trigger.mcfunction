@@ -1,0 +1,1 @@
+execute unless entity @e[distance=..5,type=!interaction,tag=sit] run execute as @e[type=interaction,tag=sit] at @s unless block ~ ~ ~ #minecraft:stairs unless block ~ ~ ~ #minecraft:slabs unless block ~ ~1 ~ #minecraft:stairs run kill @s
