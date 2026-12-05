@@ -1,0 +1,12 @@
+{
+  "function": "minecraft:set_damage",
+  "damage": {
+    "type": "minecraft:score",
+    "target": {
+      "type": "minecraft:fixed",
+      "name": "#wb_frac"
+    },
+    "score": "wb.vec",
+    "scale": 0.001
+  }
+}

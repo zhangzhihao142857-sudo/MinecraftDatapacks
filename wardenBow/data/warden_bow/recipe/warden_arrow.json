@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "warden_arrow",
+  "key": {
+    "X": {
+      "item": "minecraft:echo_shard"
+    },
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "Y": {
+      "item": "minecraft:feather"
+    }
+  },
+  "pattern": [
+    "X",
+    "#",
+    "Y"
+  ],
+  "result": {
+    "id": "minecraft:spectral_arrow",
+    "count": 4,
+    "components": {
+      "minecraft:item_name": "{\"text\":\"回响之箭\",\"color\":\"aqua\",\"italic\":false}",
+      "minecraft:lore": [
+        "{\"text\":\"回响碎片削成的箭头，飞行时带着监守者的低语。\",\"color\":\"dark_aqua\",\"italic\":false}",
+        "{\"text\":\"只有它能让监守者之弓真正发声。\",\"color\":\"gray\",\"italic\":false}"
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:custom_data": {
+        "warden_arrow": true
+      }
+    }
+  }
+}
