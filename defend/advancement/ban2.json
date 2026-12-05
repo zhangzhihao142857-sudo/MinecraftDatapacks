@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "ban": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "#defend:banitem2"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "defend:defend2"
+    }
+}

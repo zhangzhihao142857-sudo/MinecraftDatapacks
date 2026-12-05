@@ -1,0 +1,30 @@
+{
+    "replace": false,
+    "values": [
+        "#defend:banitem2",
+        "#defend:banitem3",
+        "#minecraft:boats",
+        "minecraft:water_bucket",
+        "minecraft:lava_bucket",
+        "minecraft:milk_bucket",
+        "minecraft:cod_bucket",
+        "minecraft:salmon_bucket",
+        "minecraft:tropical_fish_bucket",
+        "minecraft:pufferfish_bucket",
+        "minecraft:axolotl_bucket",
+        "minecraft:powder_snow_bucket",
+        "minecraft:potion",
+        "minecraft:splash_potion",
+        "minecraft:lingering_potion",
+        "minecraft:wind_charge",
+        "#minecraft:chest_boats",
+        "minecraft:minecart",
+        "minecraft:chest_minecart",
+        "minecraft:furnace_minecart",
+        "minecraft:tnt_minecart",
+        "minecraft:hopper_minecart",
+        "minecraft:command_block_minecart",
+        "minecraft:chorus_fruit",
+        "minecraft:ender_pearl"
+    ]
+}
