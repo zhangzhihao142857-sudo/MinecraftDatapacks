@@ -83,7 +83,10 @@ if data entity @s item.components."minecraft:custom_data".warden_arrow  → 打�
    `store result` + 缩放 1000 记录速度向量（3 个分量都记），用于调试核对。
 3. `kill` 掉箭。
 4. `launch` 里把源坐标定到眼睛：
-   `execute anchored eyes positioned ~ ~ ~ run function warden_bow:core/wave`；
+   `execute at @s anchored eyes positioned ^ ^ ^0 anchored feet run function warden_bow:core/wave`；
+   `anchored` 只对局部坐标（`^ ^ ^`）生效，而 `positioned ~ ~ ~` 取的是"当前坐标"——`at @s` 已经把它设成脚底，
+   于是 `anchored eyes` 被完全吃掉，声波从脚下出发；必须用 `^ ^ ^0` 取眼睛位置。末尾的 `anchored feet` 用来抵消
+   锚点偏移在下一次 `positioned` 时被重复叠加（MC-124140）。
    `wave` 递归时用 `positioned ^ ^ ^1` 让坐标自己往前走，**不依赖任何实体**
    （旧版靠 marker 的 `tp @s ^ ^ ^1` 推进，一旦那一步静默失败，24 次采样就全叠在同一个坐标上，
    表现为「只有脚下有一团、没有柱体」）。

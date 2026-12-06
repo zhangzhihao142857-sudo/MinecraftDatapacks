@@ -1,0 +1,4 @@
+# 身份选择菜单：只发给没有 ht_joined 标记的玩家；发出后立刻同步 leave_game 基线，避免每刻重复弹
+tellraw @s [{"text":"[Hunter Game] ","color":"gray"},{"text":"请选择身份：","color":"yellow"}]
+tellraw @s [{"text":"[ 加入猎人 ]","color":"#c1e10f","bold":true,"clickEvent":{"action":"run_command","value":"/function ht:become_hunter"},"hoverEvent":{"action":"show_text","contents":{"text":"点击成为猎人，并获得 Hunter Compass","color":"gray"}}},{"text":"    "},{"text":"[ 加入猎物 ]","color":"#e19b0f","bold":true,"clickEvent":{"action":"run_command","value":"/function ht:become_runner"},"hoverEvent":{"action":"show_text","contents":{"text":"点击成为猎物，指南针会指向你","color":"gray"}}}]
+scoreboard players operation @s ht.seenleave = @s ht.leave

@@ -1,0 +1,1 @@
+$execute if data entity @s Inventory[{Slot:$(n)b}].components."minecraft:custom_data".ht_compass run data modify storage ht:args slot set value "container.$(n)"
