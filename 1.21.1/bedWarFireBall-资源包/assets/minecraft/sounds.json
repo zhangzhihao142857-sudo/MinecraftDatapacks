@@ -1,0 +1,8 @@
+{
+  "entity.generic.eat": {
+    "sounds": []
+  },
+  "entity.player.burp": {
+    "sounds": []
+  }
+}

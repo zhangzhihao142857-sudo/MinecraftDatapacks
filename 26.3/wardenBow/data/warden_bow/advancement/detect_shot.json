@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "shot": {
+      "trigger": "minecraft:item_durability_changed",
+      "conditions": {
+        "item": {
+          "items": "minecraft:bow",
+          "components": {
+            "minecraft:custom_data": {
+              "warden_bow": true
+            }
+          }
+        },
+        "delta": -1
+      }
+    }
+  },
+  "requirements": [
+    [
+      "shot"
+    ]
+  ],
+  "rewards": {
+    "function": "warden_bow:on_shot"
+  }
+}

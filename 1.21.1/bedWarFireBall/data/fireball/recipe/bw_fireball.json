@@ -1,0 +1,40 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "group": "bw_fireball",
+    "ingredients": [
+        {
+            "item": "minecraft:fire_charge"
+        },
+        {
+            "item": "minecraft:fire_charge"
+        },
+        {
+            "item": "minecraft:fire_charge"
+        },
+        {
+            "item": "minecraft:fire_charge"
+        }
+    ],
+    "result": {
+        "id": "minecraft:paper",
+        "count": 1,
+        "components": {
+            "minecraft:custom_model_data": 1,
+            "minecraft:max_stack_size": 64,
+            "minecraft:custom_data": {
+                "bw_fireball": true
+            },
+            "minecraft:custom_name": "{\"text\":\"火球\",\"color\":\"gold\",\"italic\":false}",
+            "minecraft:lore": [
+                "{\"text\":\"你还记得起床战争吗？\",\"color\":\"gray\",\"italic\":false}"
+            ],
+            "minecraft:food": {
+                "nutrition": 0,
+                "saturation": 0,
+                "can_always_eat": true,
+                "eat_seconds": 0.1
+            }
+        }
+    }
+}

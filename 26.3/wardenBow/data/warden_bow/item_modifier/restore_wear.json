@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:set_damage",
+  "damage": {
+    "type": "minecraft:storage",
+    "storage": "warden_bow:wear",
+    "path": "frac"
+  }
+}

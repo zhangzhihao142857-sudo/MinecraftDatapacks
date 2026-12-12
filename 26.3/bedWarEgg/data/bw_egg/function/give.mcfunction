@@ -1,0 +1,2 @@
+# BedWarEgg (26.3) —— 发 16 颗造桥蛋
+give @s minecraft:echo_shard[minecraft:item_model="minecraft:egg",minecraft:custom_data={bw_egg:true},minecraft:custom_name={text:"造桥蛋",color:"aqua",italic:false},minecraft:lore=[{text:"沿视线方向在脚下铺 3 格宽白色羊毛",color:"gray",italic:false},{text:"朝下用会铺出竖直柱体，共 16 段",color:"dark_gray",italic:false},{text:"使用间隔 1.5 秒",color:"dark_gray",italic:false}],minecraft:consumable={consume_seconds:0.05,animation:"none",sound:"minecraft:block.wool.place",has_consume_particles:false},minecraft:use_cooldown={seconds:1.5,cooldown_group:"bw_egg:bridge"}] 16

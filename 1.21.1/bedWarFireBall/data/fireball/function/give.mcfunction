@@ -1,0 +1,3 @@
+# BedWarFireBall —— 发一颗火球道具（可堆叠 64，右键发射）
+# 1.21.1 没有 consumable 组件，用 food 组件实现“右键使用”：nutrition 0 + can_always_eat，吃下去不回复饥饿
+give @s minecraft:paper[minecraft:custom_model_data=1,minecraft:max_stack_size=64,minecraft:custom_data={bw_fireball:true},minecraft:custom_name='{"text":"火球","color":"gold","italic":false}',minecraft:lore=['{"text":"右键发射，爆炸不留火","color":"gray","italic":false}'],minecraft:food={nutrition:0,saturation:0.0f,can_always_eat:true,eat_seconds:0.1f}]

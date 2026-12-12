@@ -1,0 +1,18 @@
+{
+    "criteria": {
+        "eat_fireball": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:paper",
+                    "predicates": {
+                        "minecraft:custom_data": "{bw_fireball:true}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "fireball:shoot"
+    }
+}
