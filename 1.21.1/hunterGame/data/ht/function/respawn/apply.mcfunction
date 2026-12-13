@@ -1,4 +1,2 @@
 clear @s
-function ht:kit/hunter
-scoreboard players set @s ht.kit 0
-title @s actionbar {"text":"Respawned - compass restored","color":"red"}
+execute if score @s ht.respawn matches 1..60 run function ht:kit/hunter

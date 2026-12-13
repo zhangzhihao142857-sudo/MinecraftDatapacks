@@ -1,3 +1,7 @@
+
+
+
+
 # 结束/重置整局：停循环 -> 摘身份与选择标记 -> 清临时标签 -> 收指南针 -> 清分数与宏参数
 scoreboard players set #on ht.c 0
 tag @a remove hunter

@@ -1,3 +1,11 @@
+execute if entity @s[tag=hunter] run title @s actionbar {"text":"You cannot change identity","color":"red","bold":true}
+
+execute if entity @s[tag=hunter] run return fail
+
+execute if entity @s[tag=runner] run title @s actionbar {"text":"You cannot change identity","color":"red","bold":true}
+
+execute if entity @s[tag=runner] run return fail
+
 tag @s add runner
 tag @s remove hunter
 # 已选过身份：之后重载/重进都不再弹选择菜单
