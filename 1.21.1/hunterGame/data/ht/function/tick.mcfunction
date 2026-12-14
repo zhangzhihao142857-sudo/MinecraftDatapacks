@@ -7,4 +7,4 @@ execute if score #on ht.c matches 0 run return fail
 execute as @a[tag=hunter] run function ht:respawn/check
 execute as @a[tag=hunter,scores={ht.kit=1..}] run function ht:respawn/apply
 execute as @a[tag=hunter] at @s run function ht:compass/track
-execute as @a[tag=runner] if score @s ht.death matches 1.. run function ht:end_game
+execute as @a[tag=runner] if score @s ht.death matches 1.. run function ht:respawn/runner_die

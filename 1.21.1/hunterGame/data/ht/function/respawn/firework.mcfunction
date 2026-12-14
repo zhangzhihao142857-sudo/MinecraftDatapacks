@@ -1,0 +1,1 @@
+execute as @a[tag=hunter] at @s run summon minecraft:firework_rocket ~ ~ ~ {LifeTime:50}
